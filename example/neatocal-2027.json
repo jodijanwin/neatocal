@@ -17,12 +17,12 @@
   "2027-01-22": [
     {
       "title": "Wolf Moon",
-    }
+      "color": "transparent"
+    },
     {
       "title": "PA Day",
       "color": "#dcf2dc"
-    },
-    
+    }
   ],
   "2027-02-05": [
     {
@@ -51,7 +51,7 @@
   "2027-02-20": [
     {
       "title": "Snow Moon",
-      "color": "#ece0fa"
+      "color": "transparent"
     },
     {
       "title": "Lunar eclipse on your Moon",
@@ -107,7 +107,7 @@
   "2027-03-22": [
     {
       "title": "Worm Moon",
-      "color": "#ece0fa"
+      "color": "transparent"
     }
   ],
   "2027-03-26": [
@@ -147,7 +147,7 @@
   "2027-04-20": [
     {
       "title": "Pink Moon",
-      "color": "#ece0fa"
+      "color": "transparent"
     }
   ],
   "2027-05-09": [
@@ -159,7 +159,7 @@
   "2027-05-20": [
     {
       "title": "Flower Moon (Blue Moon)",
-      "color": "#ece0fa"
+      "color": "transparent"
     }
   ],
   "2027-05-24": [
@@ -176,12 +176,12 @@
   ],
   "2027-06-18": [
     {
-      "title": "Jodi & Tiwa (20)",
-      "color": "#fff1b8"
+      "title": "Strawberry Moon",
+      "color": "transparent"
     },
     {
-      "title": "Strawberry Moon",
-      "color": "#ece0fa"
+      "title": "Jodi & Tiwa (20)",
+      "color": "#fff1b8"
     }
   ],
   "2027-06-20": [
@@ -225,7 +225,7 @@
   "2027-07-18": [
     {
       "title": "Buck Moon",
-      "color": "#ece0fa"
+      "color": "transparent"
     }
   ],
   "2027-08-02": [
@@ -247,7 +247,7 @@
   "2027-08-17": [
     {
       "title": "Sturgeon Moon",
-      "color": "#ece0fa"
+      "color": "transparent"
     }
   ],
   "2027-08-26": [
@@ -271,7 +271,7 @@
   "2027-09-15": [
     {
       "title": "Harvest Moon",
-      "color": "#ece0fa"
+      "color": "transparent"
     }
   ],
   "2027-09-18": [
@@ -313,7 +313,7 @@
   "2027-10-15": [
     {
       "title": "Hunter's Moon",
-      "color": "#ece0fa"
+      "color": "transparent"
     }
   ],
   "2027-10-31": [
@@ -337,7 +337,7 @@
   "2027-11-13": [
     {
       "title": "Beaver Moon",
-      "color": "#ece0fa"
+      "color": "transparent"
     }
   ],
   "2027-11-30": [
@@ -355,7 +355,7 @@
   "2027-12-13": [
     {
       "title": "Cold Moon",
-      "color": "#ece0fa"
+      "color": "transparent"
     }
   ],
   "2027-12-21": [
