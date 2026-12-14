@@ -324,3 +324,4 @@ p {
   opacity: 1;
   color: #c9302c;
 }
+td .event{display:inline-block;width:auto;max-width:70%;margin:0 0 0 .4em;vertical-align:middle}
