@@ -1,0 +1,215 @@
+{
+  "param": {
+    "year": 2027
+  },
+  "2027-01-01": [
+    {
+      "title": "New Year's Day",
+      "color": "#fde2e2"
+    }
+  ],
+  "2027-02-05": [
+    {
+      "title": "Mali's birthday (20)",
+      "color": "#fff1b8"
+    }
+  ],
+  "2027-02-10": [
+    {
+      "title": "Ash Wednesday",
+      "color": "#eeeeee"
+    }
+  ],
+  "2027-02-14": [
+    {
+      "title": "Valentine's Day",
+      "color": "#eeeeee"
+    }
+  ],
+  "2027-02-15": [
+    {
+      "title": "Family Day",
+      "color": "#fde2e2"
+    }
+  ],
+  "2027-03-14": [
+    {
+      "title": "DST starts (clocks forward)",
+      "color": "#eeeeee"
+    }
+  ],
+  "2027-03-17": [
+    {
+      "title": "St. Patrick's Day",
+      "color": "#eeeeee"
+    }
+  ],
+  "2027-03-21": [
+    {
+      "title": "Palm Sunday",
+      "color": "#eeeeee"
+    }
+  ],
+  "2027-03-25": [
+    {
+      "title": "Maundy Thursday",
+      "color": "#eeeeee"
+    }
+  ],
+  "2027-03-26": [
+    {
+      "title": "Good Friday",
+      "color": "#fde2e2"
+    }
+  ],
+  "2027-03-28": [
+    {
+      "title": "Easter Sunday",
+      "color": "#eeeeee"
+    }
+  ],
+  "2027-03-29": [
+    {
+      "title": "Easter Monday (not stat)",
+      "color": "#e6f0fa"
+    }
+  ],
+  "2027-04-22": [
+    {
+      "title": "Earth Day",
+      "color": "#eeeeee"
+    }
+  ],
+  "2027-05-09": [
+    {
+      "title": "Mother's Day",
+      "color": "#eeeeee"
+    }
+  ],
+  "2027-05-16": [
+    {
+      "title": "Pentecost",
+      "color": "#eeeeee"
+    }
+  ],
+  "2027-05-24": [
+    {
+      "title": "Victoria Day",
+      "color": "#fde2e2"
+    }
+  ],
+  "2027-06-20": [
+    {
+      "title": "Jett's birthday (14) · Father's Day",
+      "color": "#fff1b8"
+    }
+  ],
+  "2027-06-21": [
+    {
+      "title": "National Indigenous Peoples Day",
+      "color": "#eeeeee"
+    }
+  ],
+  "2027-07-01": [
+    {
+      "title": "Canada Day",
+      "color": "#fde2e2"
+    }
+  ],
+  "2027-08-01": [
+    {
+      "title": "Emancipation Day",
+      "color": "#eeeeee"
+    }
+  ],
+  "2027-08-02": [
+    {
+      "title": "Civic Holiday (not stat)",
+      "color": "#e6f0fa"
+    }
+  ],
+  "2027-09-06": [
+    {
+      "title": "Labour Day",
+      "color": "#fde2e2"
+    }
+  ],
+  "2027-09-30": [
+    {
+      "title": "Truth & Reconciliation Day",
+      "color": "#e6f0fa"
+    }
+  ],
+  "2027-10-11": [
+    {
+      "title": "Thanksgiving",
+      "color": "#fde2e2"
+    }
+  ],
+  "2027-10-31": [
+    {
+      "title": "Halloween",
+      "color": "#eeeeee"
+    }
+  ],
+  "2027-11-07": [
+    {
+      "title": "DST ends (clocks back)",
+      "color": "#eeeeee"
+    }
+  ],
+  "2027-11-11": [
+    {
+      "title": "Remembrance Day",
+      "color": "#e6f0fa"
+    }
+  ],
+  "2027-11-28": [
+    {
+      "title": "Advent begins",
+      "color": "#eeeeee"
+    }
+  ],
+  "2027-12-05": [
+    {
+      "title": "Tiwa's birthday (45)",
+      "color": "#fff1b8"
+    }
+  ],
+  "2027-12-24": [
+    {
+      "title": "Christmas Eve",
+      "color": "#eeeeee"
+    }
+  ],
+  "2027-12-25": [
+    {
+      "title": "Christmas Day",
+      "color": "#fde2e2"
+    }
+  ],
+  "2027-12-26": [
+    {
+      "title": "Boxing Day",
+      "color": "#fde2e2"
+    }
+  ],
+  "2027-12-27": [
+    {
+      "title": "Christmas (observed)",
+      "color": "#e6f0fa"
+    }
+  ],
+  "2027-12-28": [
+    {
+      "title": "Boxing Day (observed)",
+      "color": "#e6f0fa"
+    }
+  ],
+  "2027-12-31": [
+    {
+      "title": "New Year's Eve",
+      "color": "#eeeeee"
+    }
+  ]
+}
