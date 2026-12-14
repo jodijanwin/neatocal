@@ -8,10 +8,46 @@
       "color": "#dbe8fb"
     }
   ],
+  "2027-01-04": [
+    {
+      "title": "Back to school",
+      "color": "#dcf2dc"
+    }
+  ],
+  "2027-01-10": [
+    {
+      "title": "Mars retrograde begins",
+      "color": "#ece0fa"
+    }
+  ],
+  "2027-01-22": [
+    {
+      "title": "PA Day (DDSB elem.)",
+      "color": "#dcf2dc"
+    }
+  ],
   "2027-02-05": [
     {
       "title": "Mali's birthday (20)",
       "color": "#fff1b8"
+    }
+  ],
+  "2027-02-06": [
+    {
+      "title": "Solar eclipse (Aquarius)",
+      "color": "#ece0fa"
+    }
+  ],
+  "2027-02-09": [
+    {
+      "title": "Mercury retrograde begins",
+      "color": "#ece0fa"
+    }
+  ],
+  "2027-02-13": [
+    {
+      "title": "Saturn on your Sun",
+      "color": "#ece0fa"
     }
   ],
   "2027-02-14": [
@@ -26,16 +62,66 @@
       "color": "#dbe8fb"
     }
   ],
+  "2027-02-20": [
+    {
+      "title": "Lunar eclipse on your Moon",
+      "color": "#ece0fa"
+    }
+  ],
+  "2027-03-03": [
+    {
+      "title": "Mercury retrograde ends",
+      "color": "#ece0fa"
+    }
+  ],
   "2027-03-14": [
     {
       "title": "DST starts (clocks forward)",
       "color": "#eef4fd"
     }
   ],
+  "2027-03-15": [
+    {
+      "title": "March Break",
+      "color": "#dcf2dc"
+    }
+  ],
+  "2027-03-16": [
+    {
+      "title": "March Break",
+      "color": "#dcf2dc"
+    },
+    {
+      "title": "Saturn on your IC",
+      "color": "#ece0fa"
+    }
+  ],
   "2027-03-17": [
     {
       "title": "St. Patrick's Day",
       "color": "#eef4fd"
+    },
+    {
+      "title": "March Break",
+      "color": "#dcf2dc"
+    }
+  ],
+  "2027-03-18": [
+    {
+      "title": "March Break",
+      "color": "#dcf2dc"
+    }
+  ],
+  "2027-03-19": [
+    {
+      "title": "March Break",
+      "color": "#dcf2dc"
+    }
+  ],
+  "2027-03-20": [
+    {
+      "title": "Spring equinox",
+      "color": "#ece0fa"
     }
   ],
   "2027-03-26": [
@@ -48,18 +134,42 @@
     {
       "title": "Easter Monday",
       "color": "#dbe8fb"
+    },
+    {
+      "title": "Uranus square your Moon",
+      "color": "#ece0fa"
     }
   ],
   "2027-04-01": [
     {
       "title": "Jodi's birthday (50)",
       "color": "#fff1b8"
+    },
+    {
+      "title": "Solar return · Mars direct",
+      "color": "#ece0fa"
     }
   ],
   "2027-04-14": [
     {
       "title": "Sara's birthday (48)",
       "color": "#fff1b8"
+    },
+    {
+      "title": "Chiron enters Taurus",
+      "color": "#ece0fa"
+    }
+  ],
+  "2027-04-17": [
+    {
+      "title": "Your Chiron return",
+      "color": "#ece0fa"
+    }
+  ],
+  "2027-04-21": [
+    {
+      "title": "Saturn on your Venus",
+      "color": "#ece0fa"
     }
   ],
   "2027-05-09": [
@@ -72,6 +182,24 @@
     {
       "title": "Victoria Day",
       "color": "#dbe8fb"
+    }
+  ],
+  "2027-06-04": [
+    {
+      "title": "PA Day (DDSB elem.)",
+      "color": "#dcf2dc"
+    }
+  ],
+  "2027-06-06": [
+    {
+      "title": "Uranus sextile Neptune",
+      "color": "#ece0fa"
+    }
+  ],
+  "2027-06-10": [
+    {
+      "title": "Mercury retrograde begins",
+      "color": "#ece0fa"
     }
   ],
   "2027-06-18": [
@@ -95,6 +223,26 @@
       "title": "Jeff's birthday (46)",
       "color": "#fff1b8"
     },
+    {
+      "title": "Indigenous Peoples Day",
+      "color": "#eef4fd"
+    },
+    {
+      "title": "Summer solstice",
+      "color": "#ece0fa"
+    }
+  ],
+  "2027-06-28": [
+    {
+      "title": "Neptune sextile Pluto",
+      "color": "#ece0fa"
+    }
+  ],
+  "2027-06-29": [
+    {
+      "title": "Last day of school (elem.)",
+      "color": "#dcf2dc"
+    }
   ],
   "2027-07-01": [
     {
@@ -108,10 +256,56 @@
       "color": "#fff1b8"
     }
   ],
+  "2027-07-04": [
+    {
+      "title": "Mercury retrograde ends",
+      "color": "#ece0fa"
+    }
+  ],
+  "2027-07-06": [
+    {
+      "title": "Saturn on your Mercury",
+      "color": "#ece0fa"
+    }
+  ],
+  "2027-07-18": [
+    {
+      "title": "Lunar eclipse (Capricorn)",
+      "color": "#ece0fa"
+    }
+  ],
+  "2027-07-26": [
+    {
+      "title": "Jupiter enters Virgo (your 10th)",
+      "color": "#ece0fa"
+    }
+  ],
   "2027-08-02": [
     {
       "title": "Civic Holiday",
       "color": "#dbe8fb"
+    },
+    {
+      "title": "Total eclipse on your Saturn",
+      "color": "#ece0fa"
+    }
+  ],
+  "2027-08-08": [
+    {
+      "title": "Jupiter on your Moon",
+      "color": "#ece0fa"
+    }
+  ],
+  "2027-08-13": [
+    {
+      "title": "Uranus square your Mars",
+      "color": "#ece0fa"
+    }
+  ],
+  "2027-08-17": [
+    {
+      "title": "Lunar eclipse (Aquarius)",
+      "color": "#ece0fa"
     }
   ],
   "2027-08-26": [
@@ -126,6 +320,12 @@
       "color": "#dbe8fb"
     }
   ],
+  "2027-09-13": [
+    {
+      "title": "Saturn on your Mercury (2nd)",
+      "color": "#ece0fa"
+    }
+  ],
   "2027-09-18": [
     {
       "title": "Garry's birthday (77)",
@@ -138,10 +338,28 @@
       "color": "#fff1b8"
     }
   ],
+  "2027-09-23": [
+    {
+      "title": "Fall equinox",
+      "color": "#ece0fa"
+    }
+  ],
   "2027-09-30": [
     {
       "title": "Truth & Reconciliation Day",
       "color": "#dbe8fb"
+    }
+  ],
+  "2027-10-07": [
+    {
+      "title": "Mercury retrograde begins",
+      "color": "#ece0fa"
+    }
+  ],
+  "2027-10-10": [
+    {
+      "title": "Jupiter square your Rising",
+      "color": "#ece0fa"
     }
   ],
   "2027-10-11": [
@@ -154,6 +372,18 @@
     {
       "title": "Sara & Jeff anniversary (21)",
       "color": "#fff1b8"
+    }
+  ],
+  "2027-10-19": [
+    {
+      "title": "Uranus square your Mars (2nd)",
+      "color": "#ece0fa"
+    }
+  ],
+  "2027-10-28": [
+    {
+      "title": "Mercury retrograde ends",
+      "color": "#ece0fa"
     }
   ],
   "2027-10-31": [
@@ -184,6 +414,16 @@
     {
       "title": "Tiwa's birthday (45)",
       "color": "#fff1b8"
+    }
+  ],
+  "2027-12-21": [
+    {
+      "title": "Winter solstice",
+      "color": "#ece0fa"
+    },
+    {
+      "title": "Chiron return (2nd pass)",
+      "color": "#ece0fa"
     }
   ],
   "2027-12-24": [
