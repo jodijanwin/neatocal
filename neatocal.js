@@ -702,8 +702,14 @@ function renderMoonPhase(td, year, month, day) {
     // Add inline after a space
     //
     moonElement.classList.add("moon-inline");
-    td.appendChild(H.text(" "));
-    td.appendChild(moonElement);
+    let day_span = td.querySelector(".day");
+    if (day_span) {
+      day_span.after(" ", moonElement);
+    }
+    else {
+      td.appendChild(H.text(" "));
+      td.appendChild(moonElement);
+    }
   }
 
   else {
