@@ -74,6 +74,18 @@
       "color": "#e6f0fa"
     }
   ],
+  "2027-04-01": [
+    {
+      "title": "Jodi's birthday (50)",
+      "color": "#fff1b8"
+    }
+  ],
+  "2027-04-14": [
+    {
+      "title": "Sara's birthday (48)",
+      "color": "#fff1b8"
+    }
+  ],
   "2027-04-22": [
     {
       "title": "Earth Day",
@@ -98,13 +110,27 @@
       "color": "#fde2e2"
     }
   ],
+  "2027-06-18": [
+    {
+      "title": "Jodi & Tiwa anniversary (20)",
+      "color": "#f3e0f7"
+    }
+  ],
   "2027-06-20": [
     {
-      "title": "Jett's birthday (14) · Father's Day",
+      "title": "Jett's birthday (14)",
       "color": "#fff1b8"
+    },
+    {
+      "title": "Father's Day",
+      "color": "#eeeeee"
     }
   ],
   "2027-06-21": [
+    {
+      "title": "Jeff's birthday (46)",
+      "color": "#fff1b8"
+    },
     {
       "title": "National Indigenous Peoples Day",
       "color": "#eeeeee"
@@ -114,6 +140,12 @@
     {
       "title": "Canada Day",
       "color": "#fde2e2"
+    }
+  ],
+  "2027-07-02": [
+    {
+      "title": "Leah's birthday (18)",
+      "color": "#fff1b8"
     }
   ],
   "2027-08-01": [
@@ -128,10 +160,28 @@
       "color": "#e6f0fa"
     }
   ],
+  "2027-08-26": [
+    {
+      "title": "Garry & Peggy anniversary (55)",
+      "color": "#f3e0f7"
+    }
+  ],
   "2027-09-06": [
     {
       "title": "Labour Day",
       "color": "#fde2e2"
+    }
+  ],
+  "2027-09-18": [
+    {
+      "title": "Garry's birthday (77)",
+      "color": "#fff1b8"
+    }
+  ],
+  "2027-09-21": [
+    {
+      "title": "Rachel's birthday (20)",
+      "color": "#fff1b8"
     }
   ],
   "2027-09-30": [
@@ -144,6 +194,12 @@
     {
       "title": "Thanksgiving",
       "color": "#fde2e2"
+    }
+  ],
+  "2027-10-14": [
+    {
+      "title": "Sara & Jeff anniversary (21)",
+      "color": "#f3e0f7"
     }
   ],
   "2027-10-31": [
@@ -168,6 +224,12 @@
     {
       "title": "Advent begins",
       "color": "#eeeeee"
+    }
+  ],
+  "2027-11-30": [
+    {
+      "title": "Peggy's birthday (76)",
+      "color": "#fff1b8"
     }
   ],
   "2027-12-05": [
