@@ -16,7 +16,7 @@
   ],
   "2027-01-22": [
     {
-      "title": "PA Day (DDSB elem.)",
+      "title": "PA Day",
       "color": "#dcf2dc"
     },
     {
@@ -170,13 +170,13 @@
   ],
   "2027-06-04": [
     {
-      "title": "PA Day (DDSB elem.)",
+      "title": "PA Day",
       "color": "#dcf2dc"
     }
   ],
   "2027-06-18": [
     {
-      "title": "Jodi & Tiwa anniversary (20)",
+      "title": "Jodi & Tiwa (20)",
       "color": "#fff1b8"
     },
     {
@@ -206,7 +206,7 @@
   ],
   "2027-06-29": [
     {
-      "title": "Last day of school (elem.)",
+      "title": "Last day of school",
       "color": "#dcf2dc"
     }
   ],
@@ -252,7 +252,7 @@
   ],
   "2027-08-26": [
     {
-      "title": "Garry & Peggy anniversary (55)",
+      "title": "Garry & Peggy (55)",
       "color": "#fff1b8"
     }
   ],
@@ -260,6 +260,12 @@
     {
       "title": "Labour Day",
       "color": "#dbe8fb"
+    }
+  ],
+  "2027-09-07": [
+    {
+      "title": "First Day of School",
+      "color": "#dcf2dc"
     }
   ],
   "2027-09-15": [
@@ -300,7 +306,7 @@
   ],
   "2027-10-14": [
     {
-      "title": "Sara & Jeff anniversary (21)",
+      "title": "Sara & Jeff (21)",
       "color": "#fff1b8"
     }
   ],
